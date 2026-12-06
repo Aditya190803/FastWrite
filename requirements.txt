@@ -1,7 +1,7 @@
-groq
-google-genai
-openai
-nltk
-python-dotenv
-rouge_metric
-requests
+groq==1.7.0
+google-genai==3.7.0
+openai==3.63.0
+nltk==3.10.4
+python-dotenv==1.2.4
+rouge_metric==1.0.1
+requests==2.34.2
