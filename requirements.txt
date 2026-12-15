@@ -1,6 +1,6 @@
 groq==1.7.0
-google-genai==3.7.0
-openai==3.63.0
+google-genai==3.9.0
+openai==3.69.1
 nltk==3.10.4
 python-dotenv==1.2.4
 rouge_metric==1.0.1
