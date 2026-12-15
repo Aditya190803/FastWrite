@@ -15,11 +15,11 @@ authors = [
 ]
 dependencies = [
     "groq==1.7.0",
-    "google-genai==3.7.0",
+    "google-genai==3.9.0",
     "requests==2.34.2",
     "nltk==3.10.4",
     "python-dotenv==1.2.4",
-    "openai==3.63.0",
+    "openai==3.69.1",
     "rouge_metric==1.0.1"
 ]
 

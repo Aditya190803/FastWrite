@@ -1,4 +1,8 @@
 # FastWrite
+
+> [!NOTE]
+> **This project is archived.** It got a final update in December 2026 and is no longer maintained. The code stays here, read-only, for reference.
+
 Python Module for AI-Assisted Documentation 
 
 ## Current Statistics:
